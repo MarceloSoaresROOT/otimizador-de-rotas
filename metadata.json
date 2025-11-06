@@ -1,0 +1,8 @@
+{
+  "name": "Otimizador de Rotas de Entrega",
+  "description": "Um aplicativo para otimizar rotas de entrega a partir de uma planilha do Excel, com atualizações de status em tempo real, notas e captura de fotos.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
